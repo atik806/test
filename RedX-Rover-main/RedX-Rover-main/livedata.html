@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedX Rover | লাইভ ডেটা</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* CSS এর মূল অংশ - থিমের সাথে মিল রেখে */
+        body {
+            background-image: url('mars_background.jpg'); 
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center center;
+            color: #FFFFFF;
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding-top: 90px;
+            line-height: 1.6;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+        }
+        
+        /* স্টিকি হেডার এবং নেভিগেশন স্টাইল */
+        .header {
+            position: fixed; top: 0; width: 100%; z-index: 1000;
+            background-color: rgba(0, 0, 0, 0.9);
+            padding: 10px 5%; display: flex;
+            justify-content: space-between; align-items: center;
+            border-bottom: 2px solid #FF0000;
+        }
+        .logo-container { display: flex; align-items: center; }
+        .logo-image { height: 45px; margin-right: 10px; }
+        .site-title { font-size: 1.6em; font-weight: 700; }
+        .nav-link { color: #FFFFFF; text-decoration: none; margin: 0 10px; transition: color 0.3s; }
+        .nav-link:hover { color: #FF0000; }
+        .red-x { color: red; }
+
+        /* মূল কন্টেন্ট এরিয়া */
+        main {
+            padding: 40px 5%;
+            background-color: rgba(0, 0, 0, 0.7);
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 8px;
+            min-height: 70vh;
+        }
+        h1, h2 { color: #FF0000; text-align: center; margin-bottom: 30px; }
+
+        /* লাইভ ডেটা সেকশন */
+        .data-grid { 
+            display: flex; 
+            justify-content: space-around; 
+            gap: 30px; 
+            margin-top: 40px; 
+        }
+        .data-box {
+            background-color: rgba(26, 26, 26, 0.8);
+            padding: 30px; border-radius: 10px;
+            text-align: center; border: 2px solid #FF0000;
+            flex: 1; 
+            min-width: 250px;
+        }
+        .data-value { font-size: 4em; color: #FF0000; font-weight: 700; margin: 15px 0; }
+        .data-label { color: #AAAAAA; font-size: 1.2em; }
+        
+        /* ক্যামেরা ভিউ বক্স */
+        .camera-view {
+            background-color: rgba(51, 51, 51, 0.8);
+            height: 450px; margin-top: 50px;
+            display: flex; justify-content: center; align-items: center;
+            font-size: 1.5em; border-radius: 8px; border: 1px solid #777;
+        }
+        
+        /* মোবাইলের জন্য রেসপনসিভ CSS: যখন স্ক্রিনের চওড়া 768px এর কম হবে */
+        @media (max-width: 768px) {
+            .header {
+                padding: 10px 20px; 
+            }
+            .data-grid {
+                flex-direction: column; 
+                gap: 20px; 
+            }
+            .data-box {
+                min-width: auto; 
+                padding: 20px; 
+            }
+            .data-value {
+                font-size: 3em; 
+            }
+            .camera-view {
+                height: 250px; 
+            }
+        }
+
+        /* ফুটার */
+        .footer {
+            background-color: rgba(0, 0, 0, 0.9);
+            text-align: center; padding: 20px;
+            border-top: 1px solid #333333; font-size: 0.9em;
+            color: #AAAAAA;
+        }
+        .footer-developer { color: #FF0000; margin-top: 10px; font-weight: 700; }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo-container">
+            <img src="image_291d23.png" alt="RedX Rover লোগো" class="logo-image">
+            <div class="site-title">
+                <span style="color: #FFFFFF;">Red</span><span class="red-x">X</span><span style="color: #FFFFFF;"> Rover</span>
+            </div>
+        </div>
+        <nav>
+            <a href="index.html" class="nav-link">হোম</a>
+            <a href="livedata.html" class="nav-link" style="color: #FF0000;">লাইভ ডেটা</a>
+            <a href="gallery.html" class="nav-link">গ্যালারি</a> 
+            <a href="research.html" class="nav-link">গবেষণা</a> 
+            <a href="project_details.html" class="nav-link">প্রোজেক্ট বিবরণী</a>
+            <a href="shop.html" class="nav-link">শপ</a>
+            <a href="contact.html" class="nav-link">যোগাযোগ</a>
+        </nav>
+    </header>
+
+    <main>
+        
+        <h1>সরাসরি রোভার স্ট্যাটাস</h1>
+        <p style="text-align: center; color: #AAAAAA; font-size: 1.1em;">মঙ্গলের পৃষ্ঠ থেকে রিয়েল-টাইম সেন্সর ডেটা</p>
+        
+        <div class="data-grid">
+            <div class="data-box">
+                <h2>মঙ্গলের তাপমাত্রা</h2>
+                <p class="data-value">-48°C</p>
+                <p class="data-label">সর্বশেষ আপডেট: ০.৫ সেকেন্ড আগে</p>
+            </div>
+            <div class="data-box">
+                <h2>বায়ুমণ্ডলের আর্দ্রতা</h2>
+                <p class="data-value">0.9%</p>
+                <p class="data-label">মঙ্গলের বায়ুমণ্ডলীয় অবস্থা</p>
+            </div>
+            <div class="data-box">
+                <h2>ব্যাটারি স্ট্যাটাস</h2>
+                <p class="data-value">85%</p>
+                <p class="data-label">সৌর প্যানেল চার্জিং</p>
+            </div>
+        </div>
+
+        <h2 style="text-align: center; margin-top: 50px; color: #FFFFFF;">রোভারের অবস্থান (মানচিত্র)</h2>
+        <div class="camera-view">
+            <p style="color: #AAAAAA;">[মঙ্গলের ম্যাপে রোভারের অবস্থান এখানে যুক্ত হবে]</p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>RedX Rover মিশন। সর্বস্বত্ব সংরক্ষিত &copy; ২০২৫। | মঙ্গলের পথে নতুন দিগন্ত।</p>
+        <p class="footer-developer">Developer sadman and amn </p>
+    </footer>
+
+</body>
+</html>

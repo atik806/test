@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedX Rover | গ্যালারি</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* CSS এর মূল অংশ - থিমের সাথে মিল রেখে */
+        body {
+            background-image: url('mars_background.jpg'); 
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center center;
+            color: #FFFFFF;
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding-top: 90px;
+            line-height: 1.6;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+        }
+        
+        /* স্টিকি হেডার এবং নেভিগেশন স্টাইল */
+        .header {
+            position: fixed; top: 0; width: 100%; z-index: 1000;
+            background-color: rgba(0, 0, 0, 0.9);
+            padding: 10px 5%; display: flex;
+            justify-content: space-between; align-items: center;
+            border-bottom: 2px solid #FF0000;
+        }
+        .logo-container { display: flex; align-items: center; }
+        /* লোগো ফাইলের নাম: image_291d23.png */
+        .logo-image { height: 45px; margin-right: 10px; }
+        .site-title { font-size: 1.6em; font-weight: 700; }
+        .nav-link { color: #FFFFFF; text-decoration: none; margin: 0 10px; transition: color 0.3s; }
+        .nav-link:hover { color: #FF0000; }
+        .red-x { color: red; }
+
+        /* মূল কন্টেন্ট এরিয়া */
+        main {
+            padding: 40px 5%;
+            background-color: rgba(0, 0, 0, 0.7);
+            margin: 20px auto;
+            max-width: 1200px;
+            border-radius: 8px;
+            min-height: 70vh;
+        }
+        h1, h2 { color: #FF0000; text-align: center; margin-bottom: 30px; }
+        
+        /* গ্যালারি কার্ডের স্টাইল */
+        .content-grid {
+            display: flex; flex-wrap: wrap;
+            justify-content: space-around; gap: 30px;
+        }
+        .item-card {
+            background-color: rgba(17, 17, 17, 0.8);
+            padding: 20px;
+            width: 45%; 
+            border-radius: 8px; text-align: center;
+            border: 1px solid #333333;
+            box-shadow: 0 0 10px rgba(255, 0, 0, 0.2);
+        }
+        .item-card img { 
+            max-width: 100%; 
+            height: 300px; /* একটি নির্দিষ্ট উচ্চতা নির্ধারণ করা হয়েছে */
+            object-fit: cover; 
+            border-radius: 5px; 
+            margin-bottom: 15px;
+            border: 2px solid #FF0000; 
+        }
+        .video-card {
+            width: 95%; 
+            margin: 30px auto;
+        }
+        .gallery-video {
+            width: 100%; border: 3px solid #FF0000; border-radius: 8px;
+        }
+        
+        @media (max-width: 768px) {
+            .item-card {
+                width: 95%; 
+            }
+            .item-card img { 
+                height: 250px; 
+            }
+        }
+
+        /* ফুটার */
+        .footer {
+            background-color: rgba(0, 0, 0, 0.9);
+            text-align: center; padding: 20px;
+            border-top: 1px solid #333333; font-size: 0.9em;
+            color: #AAAAAA;
+        }
+        .footer-developer { color: #FF0000; margin-top: 10px; font-weight: 700; }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo-container">
+            <img src="image_291d23.png" alt="RedX Rover লোগো" class="logo-image">
+            <div class="site-title">
+                <span style="color: #FFFFFF;">Red</span><span class="red-x">X</span><span style="color: #FFFFFF;"> Rover</span>
+            </div>
+        </div>
+        <nav>
+            <a href="index.html" class="nav-link">হোম</a>
+            <a href="livedata.html" class="nav-link">লাইভ ডেটা</a>
+            <a href="gallery.html" class="nav-link" style="color: #FF0000;">গ্যালারি</a> 
+            <a href="research.html" class="nav-link">গবেষণা</a> 
+            <a href="project_details.html" class="nav-link">প্রোজেক্ট বিবরণী</a>
+            <a href="shop.html" class="nav-link">শপ</a>
+            <a href="contact.html" class="nav-link">যোগাযোগ</a>
+        </nav>
+    </header>
+
+    <main>
+        
+        <h1>গ্যালারি ও ভিডিও ফুটেজ</h1>
+        <p style="text-align: center; color: #AAAAAA; font-size: 1.1em;">রোভার দ্বারা সংগৃহীত উচ্চ-রেজোলিউশন ছবি এবং ভিডিও ক্লিপ।</p>
+        
+        <div class="content-grid">
+            
+            <div class="item-card">
+                <h3 style="color: #FFFFFF;">মঙ্গলের পাথুরে দিগন্ত</h3>
+                <img src="image_1cd776.jpg" alt="মঙ্গলের পাথুরে দিগন্তের ছবি">
+                <p style="color: #AAAAAA;">পাথুরে ভূমির প্রথম দৃশ্য, সোল ৬৪ এ তোলা।</p>
+            </div>
+
+            <div class="item-card">
+                <h3 style="color: #FFFFFF;">স্বয়ংক্রিয় পথচলা</h3>
+                <img src="Gemini_Generated_Image_99bnzm99bnzm99bn.jpg" alt="রোভারের স্বয়ংক্রিয় পথচলার ছবি">
+                <p style="color: #AAAAAA;">পাহাড়ে রোভারের স্বয়ংক্রিয় পথ চলার দৃশ্য।</p>
+            </div>
+
+            <div class="item-card video-card">
+                <h3 style="color: #FFFFFF;">ভিডিও ফুটেজ (পৃষ্ঠতলের অনুসন্ধান)</h3>
+                <iframe width="100%" height="400" 
+                    src="https://www.youtube.com/embed/ryX3YpZSme0" 
+                    frameborder="0" allowfullscreen class="gallery-video">
+                </iframe>
+                <p style="color: #AAAAAA; margin-top: 10px;">সংগৃহীত অডিও সহ ভিডিও ক্লিপ।</p>
+            </div>
+            
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>RedX Rover মিশন। সর্বস্বত্ব সংরক্ষিত &copy; ২০২৫। | মঙ্গলের পথে নতুন দিগন্ত।</p>
+        <p class="footer-developer">Developed by - AMN and S</p>
+    </footer>
+
+</body>
+</html>
